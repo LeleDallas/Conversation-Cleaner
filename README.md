@@ -7,7 +7,7 @@
 
 <p align="center">
     <a href="https://go-skill-icons.vercel.app/">
-             <img src="https://go-skill-icons.vercel.app/api/icons?i=chrome,firefox,js,html,css" />
+             <img src="https://go-skill-icons.vercel.app/api/icons?i=chrome,edge,firefox,js,html,css" />
     </a>
 </p>
 
@@ -71,7 +71,16 @@ In the meantime, you can install it manually by loading it as an unpacked extens
 1. Open Chrome and navigate to `chrome://extensions/` 🌐
 2. Enable **Developer mode** by toggling the switch in the top right corner ⚙️
 3. Click **Load unpacked** 📂
-4. Locate and select the **Conversation-Cleaner** extension folder 📁
+4. Locate and select the **chrome** folder 📁
+
+### Microsoft Edge
+
+The Edge build uses the same Chromium-based extension APIs as the Chrome build. To install it manually:
+
+1. Open Edge and navigate to `edge://extensions/` 🌐
+2. Enable **Developer mode** ⚙️
+3. Click **Load unpacked** 📂
+4. Locate and select the **edge** folder 📁
 
 ### Firefox
 
@@ -81,7 +90,7 @@ In the meantime, you can install it manually by loading it as a temporary add-on
 
 1. Open Firefox and navigate to `about:debugging#/runtime/this-firefox` 🌐
 2. Click **Load Temporary Add-on...** 📂
-3. Locate and select the **manifest.json** file in the **Conversation-Cleaner** extension folder 📄
+3. Locate and select the **manifest.json** file in the **firefox** folder 📄
 
 
 
